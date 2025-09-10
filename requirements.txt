@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langchain_openai
+langserve
+fastapi
+uvicorn
+pydantic
+pandas
+pytest
+python-dotenv
+langchain-groq
